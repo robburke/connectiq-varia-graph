@@ -8,7 +8,7 @@ if [ ! -f developer_key ]; then
   exit 1
 fi
 mkdir -p bin
-for f in power cadence hr; do
+for f in power cadence hr speed; do
   monkeyc -d "$DEVICE" -f "$f.jungle" -o "bin/VariaSafe-$f.prg" -y developer_key
   echo "built bin/VariaSafe-$f.prg ($DEVICE)"
 done

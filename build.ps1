@@ -6,7 +6,7 @@ if (-not (Test-Path "developer_key")) {
     exit 1
 }
 New-Item -ItemType Directory -Force -Path bin | Out-Null
-foreach ($f in @("power","cadence","hr")) {
+foreach ($f in @("power","cadence","hr","speed")) {
     monkeyc -d $Device -f "$f.jungle" -o "bin/VariaSafe-$f.prg" -y developer_key
     if ($LASTEXITCODE -ne 0) { Write-Error "build failed for $f"; exit 1 }
     Write-Output "built bin/VariaSafe-$f.prg ($Device)"

@@ -2,6 +2,7 @@
     <string id="AppNamePower">Varia-Safe Power</string>
     <string id="AppNameCadence">Varia-Safe Cadence</string>
     <string id="AppNameHr">Varia-Safe HR</string>
+    <string id="AppNameSpeed">Varia-Safe Speed</string>
     <string id="FtpTitle">FTP (watts)</string>
     <string id="MaxHrTitle">Max HR fallback (bpm)</string>
     <string id="WindowTitle">Graph window (seconds)</string>

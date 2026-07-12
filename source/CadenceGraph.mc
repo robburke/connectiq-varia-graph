@@ -46,7 +46,8 @@ class CadenceField extends GraphField {
         var cx = x + s / 2;
         var cy = y + (58 * s) / 100;
         var r = (32 * s) / 100;
-        dc.setPenWidth(2);
+        var pw = (s >= 22) ? 3 : 2;   // scale stroke with size so it doesn't thin out at 5-up
+        dc.setPenWidth(pw);
         dc.drawCircle(cx, cy, r);
         dc.setPenWidth(1);
         dc.fillPolygon([
